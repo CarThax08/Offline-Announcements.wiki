@@ -16,7 +16,7 @@ Navigate to the folder you downloaded the source code to (If it's a zip or tar.g
 Make sure you have Maven installed and run\ ```mvn clean install```
 
 # *Using Jenkins*
-Download the jar from Jenkins and drag it into you plugins folder (That goes for all the methods)\
+Download the jar from Jenkins and drag it into you plugins folder (That goes for all the methods)
 
 Let me know of any errors.
 
